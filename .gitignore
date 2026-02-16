@@ -23,8 +23,6 @@ yarn-debug.log*
 yarn-error.log*
 
 # Local env files
-.env
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -41,3 +39,4 @@ project.md
 project.txt
 README.md
 talk-to-ai/
+config.bat
